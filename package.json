@@ -1,10 +1,12 @@
 {
   "name": "denivapx",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Type-safe JavaScript and TypeScript SDK for Denivapx",
   "type": "module",
   "sideEffects": false,
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
