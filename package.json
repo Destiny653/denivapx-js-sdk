@@ -1,6 +1,6 @@
 {
   "name": "denivapx",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "Type-safe JavaScript and TypeScript SDK for Denivapx",
   "type": "module",
   "sideEffects": false,
